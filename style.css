@@ -1,7 +1,17 @@
+
+html, body{
+    height:100%;
+}
+
 body{
-    background-color: lightblue;
+    background: linear-gradient(to top, darkblue, lightblue);
 }
 h1{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: purple;
+}
+p:nth-of-type(3){
+    color: darkblue;
+    font-weight: bold;
+    font-family: Comic Sans MS;
 }
